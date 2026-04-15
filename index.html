@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopwithme - Buy & Sell Anything</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="https://via.placeholder.com/180x180.png?text=SWM">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Shopwithme</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="buy.html">Buy</a>
+                <a href="sell.html">Sell</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <h1>Buy and sell anything, locally and securely</h1>
+            <p>Welcome to Shopwithme — your simple marketplace to discover great offers, list items fast, and connect with buyers or sellers. List designs, paintings, templates, posters, stickers, images, and more, or browse the full range of creative and everyday goods.</p>
+            <div class="actions">
+                <a class="button button-primary" href="buy.html">Browse Listings</a>
+                <a class="button button-secondary" href="sell.html">Sell an Item</a>
+                <button id="install-button" class="button button-primary button-install" type="button">Install Shopwithme</button>
+            </div>
+
+            <div class="login-panel">
+                <h2>Login to explore</h2>
+                <form class="login-form" action="#" method="post">
+                    <input type="text" placeholder="Email or contact number" required>
+                    <button class="button button-primary" type="submit">Continue</button>
+                </form>
+            </div>
+
+            <div class="floating-options">
+                <div class="floating-card floating-card--buy">
+                    <span>Buy</span>
+                    <p>Browse products, compare brands, and secure the best deals.</p>
+                </div>
+                <div class="floating-card floating-card--sell">
+                    <span>Sell</span>
+                    <p>List any item in seconds and get offers from local buyers.</p>
+                </div>
+                <div class="floating-card floating-card--rent">
+                    <span>Rent</span>
+                    <p>Share or rent items with flexible terms and fast responses.</p>
+                </div>
+            </div>
+
+            <div class="brand-bubbles">
+                <div class="brand-bubble">Nike</div>
+                <div class="brand-bubble">Adidas</div>
+                <div class="brand-bubble">Apple</div>
+                <div class="brand-bubble">Samsung</div>
+                <div class="brand-bubble">Toyota</div>
+                <div class="brand-bubble">Sony</div>
+            </div>
+
+            <div class="hero-3d-container">
+                <div class="hero-card hero-card--fashion">
+                    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Nike Adidas fashion">
+                    <div class="hero-card-info">
+                        <strong>Nike + Adidas</strong>
+                        <p>Top sportswear and street style collections.</p>
+                    </div>
+                </div>
+                <div class="hero-card hero-card--electronics">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80" alt="Electronics brands">
+                    <div class="hero-card-info">
+                        <strong>Electronics</strong>
+                        <p>Phones, laptops, and audio gear from global brands.</p>
+                    </div>
+                </div>
+                <div class="hero-card hero-card--vehicle">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Car brands">
+                    <div class="hero-card-info">
+                        <strong>Toyota + Honda</strong>
+                        <p>Trusted vehicles and automotive deals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card app-dashboard">
+            <div class="section-title">Your Custom App Dashboard</div>
+            <p>Quick access to buying, selling, renting, delivery, and live support — all within your own marketplace app interface.</p>
+            <div class="dashboard-grid">
+                <a class="dashboard-card" href="buy.html">Browse Listings</a>
+                <a class="dashboard-card" href="sell.html">Create Listing</a>
+                <a class="dashboard-card" href="buy.html#delivery">Delivery Services</a>
+                <a class="dashboard-card" href="buy.html#communication">Chat & Calls</a>
+            </div>
+        </section>
+
+        <section class="card brand-gallery-home">
+            <div class="section-title">Top Brands</div>
+            <div class="brand-gallery">
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=120&q=80" alt="Nike logo">
+                    <span>Nike</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1580734071829-0e5b08f0c909?auto=format&fit=crop&w=120&q=80" alt="Adidas logo">
+                    <span>Adidas</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=120&q=80" alt="Apple product">
+                    <span>Apple</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=120&q=80" alt="Samsung product">
+                    <span>Samsung</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=120&q=80" alt="Toyota car">
+                    <span>Toyota</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=120&q=80" alt="Honda car">
+                    <span>Honda</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1497294815431-9365093b7331?auto=format&fit=crop&w=120&q=80" alt="Sony product">
+                    <span>Sony</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1555529408-6a85cfcd86df?auto=format&fit=crop&w=120&q=80" alt="Puma shoes">
+                    <span>Puma</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=120&q=80" alt="Canon camera">
+                    <span>Canon</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=120&q=80" alt="Dell laptop">
+                    <span>Dell</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=120&q=80" alt="BMW car">
+                    <span>BMW</span>
+                </div>
+                <div class="brand-card">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=120&q=80" alt="Mercedes car">
+                    <span>Mercedes</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Popular categories</h2>
+            <div class="grid grid-3">
+                <div class="product-card">
+                    <h3>Electronics</h3>
+                    <p>Phones, laptops, accessories, and more.</p>
+                </div>
+                <div class="product-card">
+                    <h3>Fashion</h3>
+                    <p>Clothing, shoes, bags, and accessories.</p>
+                </div>
+                <div class="product-card">
+                    <h3>Home & Living</h3>
+                    <p>Furniture, decor, appliances, and tools.</p>
+                </div>
+                <div class="product-card">
+                    <h3>Vehicles</h3>
+                    <p>Cars, bikes, spare parts, and transport services.</p>
+                </div>
+                <div class="product-card">
+                    <h3>Services</h3>
+                    <p>Local services for every need.</p>
+                </div>
+                <div class="product-card">
+                    <h3>Other</h3>
+                    <p>Anything else you want to buy or sell.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Shopwithme. All rights reserved.</p>
+    </footer>
+</body>
+</html>
